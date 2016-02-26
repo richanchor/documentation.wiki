@@ -15,7 +15,9 @@ Both of them required stable, high available and keep in mind that the highest p
 
 Until here, you may want to ask, analytics??? What we analyze for?
 
-The answer is user behavior, like what Google Analytics do, a dashboard for user behavior on site. The destination site is our partner, where we put our script on, it’s eva.vn. We built a cross recommendation system for eva.vn and alezaa book/magazine (see [here](http://blog.richanchor.com/2016/01/04/cross-domain-recommendation-system-in-rich-anchor)). An analyzed data dashboard on user behaviour will show how good it is. That's why a dashboard is so important.
+The answer is user behavior, like what Google Analytics do, a dashboard for user behavior on site. The destination site is our partner, where we put our script on, it’s eva.vn.
+
+We built a cross recommendation system for eva.vn and alezaa book/magazine (see [here](http://blog.richanchor.com/2016/01/04/cross-domain-recommendation-system-in-rich-anchor)). An analyzed data dashboard on user behaviour will show how good it is. That's why a dashboard is so important.
 
 ## Looking for a solution
 
@@ -23,7 +25,7 @@ As mentioned above, our problem is very similar to Google Analytics which is per
 
 To setup Google Analytics, Google requires you to add analytics.js to Your Site. Such page also explains more detail about what the script does. However we could move forward quickly by turning on developer mode on browser and open http://vnexpress.net/
 
-[](https://blogdotrichanchordotcom.files.wordpress.com/2016/02/screen-shot-2016-02-26-at-1-21-35-am.png)
+![](https://blogdotrichanchordotcom.files.wordpress.com/2016/02/screen-shot-2016-02-26-at-1-21-35-am.png)
 
 As you can see, there is a GET request that was sent to https://www.google-analytics.com/r/collect
 Let’s see what is it
@@ -38,11 +40,11 @@ So, it’s a GIF image file which have size is 35 bytes.
 
 In fact, it’s a 1 x 1 pixel GIF
 
-[](https://blogdotrichanchordotcom.files.wordpress.com/2016/02/screen-shot-2016-02-26-at-1-32-32-am.png)
+![](https://blogdotrichanchordotcom.files.wordpress.com/2016/02/screen-shot-2016-02-26-at-1-32-32-am.png)
 
 There is a GET request with several parameters, that means in server side, Google web server will collect a log line for such request and then post-process it later. Data from logs will be extracted, transformed then loaded to a DB which GA Dashboard query to get data.
 
-[](https://blogdotrichanchordotcom.files.wordpress.com/2016/02/gatcprocessing1.png)
+![](https://blogdotrichanchordotcom.files.wordpress.com/2016/02/gatcprocessing1.png)
 
 That’s a brief of what GA does to collect data. Here is what we have learnt from GA:
 
