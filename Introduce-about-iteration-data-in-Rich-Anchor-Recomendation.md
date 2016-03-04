@@ -4,7 +4,7 @@ In Rich Anchor Recomendation System, we do a lot of iteration processes, each it
 ##Why do we use it?
 Output of an iteration can be removed/modified while another process is reading it, so the iteration process use that output has wrong result or stop running.
 
-I have a task, crawl the 300 newest urls of [eva.vn](eva.vn) to recommendation system can show recommend book list for user. Per 5 minutes, the crawler will run to get the 300 newest urls, time to finish crawl among 6 to 8 minutes, in crawler running, widget of Alezaa in eva.vn consecutive request to the recommendation system to get recommend book list. So recommendation system need read the newest crawl data, solution is use soft link in linux, create _current_ always point to the newest crawl data, the crawling data is store in _next_ soft link. So, recommendation system will read data from /home/thai/crawl/sites/eva.vn/current.
+I have a task, crawl the 300 newest urls of [eva.vn](eva.vn) to recommendation system can show recommend book list for user. Per 5 minutes, the crawler will run to get the 300 newest urls, time to finish crawl among 6 to 8 minutes, in crawler running, widget of Alezaa in eva.vn consecutive request to the recommendation system to get recommend book list. So recommendation system need read the newest crawl data, solution is use soft link in linux, create **current** always point to the newest crawl data, the crawling data is store in **next** soft link. So, recommendation system will read data from /home/thai/crawl/sites/eva.vn/current.
 
 
 ##How do use it?
