@@ -1,6 +1,10 @@
 ##What is iteration data?
-
+In [wikipedia](https://en.wikipedia.org/wiki/Iteration), I have a definition about iteration: _"Iteration is the act of repeating a process, either to generate an unbounded sequence of outcomes, or with the aim of approaching a desired goal, target or result. Each repetition of the process is also called an "iteration", and the results of one iteration are used as the starting point for the next iteration."_
+In Rich Anchor Recomendation System, we do a lot of iteration process, each iteration has input and output data, output of an iteration will become input of another iteration process.
 ##Why do we use it?
+Output of an iteration can be removed/modified while another process is reading it, so the iteration process use that output has wrong result or stop running.
+
+I have a task, crawl the 300 newest urls of [eva.vn](eva.vn) to recommendation system can show recommend book list for user. Per 5 minutes, the crawler will run to get the 300 newest urls, time to finish crawl among 6 to 8 minutes, in crawler running, widget of Alezaa in eva.vn consecutive request to the recommendation system to get recommend book list. So recommendation system read
 
 ##How do use it?
 I will show a example about use iteration data in crawl eva.vn content, include a set of information of a url: url link, tag, category, time post, event content of url.
