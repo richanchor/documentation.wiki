@@ -167,4 +167,4 @@ Final, when running the EvaVn, the results like this:
 ![Example folder](http://i.imgur.com/1UkiFQx.png)
 
 ##Conclude
-Iteration data is a good solution to create, read and manage data, which have a lot of versions. But only with not too big data, because with a large of data, store many version of data can eat a lot of storage. Github also using iteration data to [save snapshot](https://git-scm.com/book/en/v2/Getting-Started-Git-Basics) of code commit, but with large files, they also have others method to save storage and bandwidth.
+Iteration data is a good solution to create, read and manage data, which have a lot of versions. But only with not too big data, because with a large of data, store many version of data can eat a lot of storage. Github also using iteration data to [save snapshot](https://git-scm.com/book/en/v2/Getting-Started-Git-Basics) of code commit, but with large files, they also have [other method](https://help.github.com/articles/versioning-large-files/) to save storage and bandwidth.
