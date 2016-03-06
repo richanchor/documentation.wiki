@@ -29,4 +29,4 @@ After that, edit file crawler.config.xml to set variable to eva.vn site.
 Okie, I finished initial for crawl eva.vn
 Now, let's see the code I use to iteration data.
 
-![http://i.imgur.com/1UkiFQx.png](example folder )
+![Example folder](http://i.imgur.com/1UkiFQx.png)
