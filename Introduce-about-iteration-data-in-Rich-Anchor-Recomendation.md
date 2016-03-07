@@ -1,8 +1,9 @@
 ##What is iteration data?
 According to [wikipedia](https://en.wikipedia.org/wiki/Iteration), _"Iteration is the act of repeating a process, either to generate an unbounded sequence of outcomes, or with the aim of approaching a desired goal, target or result. Each repetition of the process is also called an "iteration", and the results of one iteration are used as the starting point for the next iteration."_
 In Rich Anchor Recommendation, we do a lot of iterative processes, each iteration has input and output data, output of an iteration will become input of another iteration process.
+
 ![File snapshot in github.com](https://git-scm.com/book/en/v2/book/01-introduction/images/snapshots.png)
-File snapshot in github.com
+Example about iteration data: File snapshot in github.com.
 
 ##Why do we use it?
 Output of an iteration can be removed/modified while another process is reading it, so the iteration process use that output has wrong result or stop running.
@@ -91,12 +92,16 @@ These structure follow the logic: new coming output will be written to "next" ve
 Final, after performing crawler for eva.vn, the result looks like this:
 ![Example folder](http://i.imgur.com/1UkiFQx.png)
 To come back to a specific version, 2016_03_03_16_55_44 for example, just do this:
+```
 rm /home/thai/alezaa/current
 ln -s /home/thai/alezaa/2016_03_03_16_55_44 /home/thai/alezaa/current
+```
 
 Now, in another process, just always access to the soft link "current"
+```
 readlink /home/thai/alezaa/current
 ls  /home/thai/alezaa/current
+```
 
 ##Conclude
 Iteration data is a good solution to create, read and manage data, which have a lot of versions. But only with not too big data, because with a large of data, storing many versions can eat a lot of storage. Good solution is to limit number of the versions, we can create a process to delete obsolete versions.
