@@ -20,8 +20,11 @@ You can see result of other users when changing uid query param, all of the avai
 * [list users](https://drive.google.com/file/d/0B0tlVqWS0XzXMFROVGQ2dWVOekU/view?usp=sharing)
 
 Besides, with second application, when we input an url's content or just content, we can predict which users will be interested in.(We have mentioned about consumer prediction before, that version is built based on categorical data only, now we can build a new model based on the content. Hopefully this could help content providers to measure the popularity of a document before publishing it)
+
 We can input an url (now we support only for eva.vn's url) http://ra2v.richanchor.com/usersim/?f=text&url=http://eva.vn/tu-van-tinh-yeu/dung-nghe-nhung-gi-phu-nu-noi-c273a218267.html
+
 Or we can input text: http://ra2v.richanchor.com/usersim/?f=text&input=c%C3%A1c%20m%C3%B3n%20%C4%83n%20ng%C3%A0y%20t%E1%BA%BFt%20%E1%BB%9F%20vi%E1%BB%87t%20nam%20r%E1%BA%A5t%20ngon
+
 Similarly, you can change URL variable in the query param into a different Eva’s URL or give an input with input query param type and find the result yourself.
 Note: the context that we used are crawled from 5 categories on eva.vn and we only have the content parser for Eva.vn. Don’t try links from different websites, our service will not work properly. And please don't spam, the service is just for demo test, we'll close immediately if it hurts our server's performance.
 
