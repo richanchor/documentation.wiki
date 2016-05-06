@@ -4,7 +4,7 @@
 
 We have an interesting talk with [Money Lover](https://moneylover.me/). It's an money/finance management for people. Using this app, an user will note a message each time they spend money. To serve their users better, Money Lover wants to know what kind of service/product category of users' spent money.
 
-!()[https://blogdotrichanchordotcom.files.wordpress.com/2016/05/finance_classify.jpg]
+![](https://blogdotrichanchordotcom.files.wordpress.com/2016/05/finance_classify.jpg)
 
 Fortunately, we have a nice classification method for short message. Then Money Lover and us decided to try it.
 
