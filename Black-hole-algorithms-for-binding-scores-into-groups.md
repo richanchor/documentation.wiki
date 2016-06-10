@@ -26,7 +26,7 @@ This post introduces a natural-based method, which is inspired by [black hole](h
 
 #### Step 1. Sort the array by decrease order (increase order is ok, too).
 
-#### Step 2. Define a gravitational force between two scores
+#### Step 2. Define a gravitational force function between two scores
 
 #### Step 3. Grouping
 
@@ -54,6 +54,25 @@ Groups: {# # #}, {@ @ @ @}, {& & &}
 ```
 
 ### Tuning (F, e) parameters and algorithms' complexity
+
+Let's look again into the gravitational force function
+
+We can see:
+ - The higher **F**, the less group can be divided. (strong force pull more matter, so less chance to create many of groups)
+ - The higher **e**, the more group can be divided. (less force pull less matter, more chance to create many of groups)
+
+So we have three ways of tuning **(F, e)**, and so perform different algorithms' complexity
+
+#### Fix F and find e
+We search for value of **e** until the algorithms can divide array into K groups.  
+
+Complexity: Nlog
+
+#### Fix e and find F
+
+#### Find both F and e
+
+The result in the example from this post's introduction came from assigning fixed parameter **e = 4.0**
 
 
 ## Application
