@@ -70,8 +70,10 @@ Let's look again into the gravitational force function
 ![](https://blogdotrichanchordotcom.files.wordpress.com/2016/06/natural_force_function.jpg)
 
 We can see:
- - The higher **F** requires a greater **f**, the less group can be divided. (strong force pull more matter, so less chance to create many of groups)
+ - The higher **F** requires a greater **f**, so the less group can be divided. (strong force pull more matter, so less chance to create many of groups)
  - The higher **e** causes a weaker force, the more group can be divided. (less force pull less matter, more chance to create many of groups)
+
+![](https://blogdotrichanchordotcom.files.wordpress.com/2016/06/natural_force_kfe.jpg)
 
 By these observations, we have three ways of tuning **(F, e)**, and so perform different algorithms' complexity
 
@@ -81,7 +83,7 @@ We search for value of **e** until the algorithms can divide array into K groups
 
 So the space to find **e** is **Re = (100 - 1) / epsilon**
 
-Complexity: N*log(Re)
+Complexity: **N*log(Re)**
 
 Using this way we must ensure the range contains the value of **e** which can divide arrays into K groups.
 
@@ -91,7 +93,7 @@ This similar to method above, we search for F between the range of (max array va
 
 **RF = (max value - min value) / epsilon**
 
-Complexity: N*log(RF)
+Complexity: **N*log(RF)**
 
 Using this way we must ensure the range contains the value of **F** which can divide arrays into K groups.
 
@@ -104,7 +106,7 @@ The result in the example from this post's introduction came from assigning fixe
 
 This way requires us to find **e** in **Re**, for each of **e** we find **F** in **RF** until the array can be divided into K groups.
 
-Complexity **N*log(Re)*log(RF)**.
+Complexity: **N*log(Re)*log(RF)**.
 
 We recommend this third method in case we have no ideas about array's values distribution
 
