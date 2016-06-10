@@ -34,7 +34,7 @@ This algorithms requires tuning two parameters
  - **F**: a threshold of **f** value. If **f >= F** then x and y will be collapsed into the same group.
  - **e**: we define **e** base on array values' distribution. **e >= 2**
 
-This post also has a detail about tuning F and e bellow.
+This post also has a detail about [tuning F and e](https://github.com/richanchor/documentation/wiki/Black-hole-algorithms-for-binding-scores-into-groups#tuning-f-e-parameters-and-algorithms-complexity) bellow.
 
 Note: We don't use gravitational coefficient **G** in Newton's formula because there's no Earth here :)
 
@@ -43,7 +43,7 @@ Note: We don't use gravitational coefficient **G** in Newton's formula because t
 ##### 3.0.
  - If array is empty
    - If group count = K, exit.
-   - Else go to step 2. and tuning parameters **F** and **e**
+   - Else go to step 2. and [tuning parameters](https://github.com/richanchor/documentation/wiki/Black-hole-algorithms-for-binding-scores-into-groups#tuning-f-e-parameters-and-algorithms-complexity) **F** and **e**
  - If array is not empty, go to step **3.1.**
 ##### 3.1. Create a new group G, increase group count. Poll (pick and remove from array) X as first value of arrays, put X to new group. Go to step **3.2.**
 
