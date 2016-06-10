@@ -28,6 +28,16 @@ This post introduces a natural-based method, which is inspired by [black hole](h
 
 #### Step 2. Define a gravitational force function between two scores
 
+![](https://blogdotrichanchordotcom.files.wordpress.com/2016/06/natural_force_function.jpg)
+
+This algorithms requires tuning two parameters
+ - **F**: a threshold of **f** value. If **f >= F** then x and y will be collapsed into the same group.
+ - **e**: we define **e** base on array values' distribution. **e >= 2**
+
+This post also has a detail about tuning F and e bellow.
+
+Note: We don't use gravitational coefficient **G** in Newton's formula because there's no Earth here :)
+
 #### Step 3. Grouping
 
 ##### 3.0.
@@ -57,23 +67,46 @@ Groups: {# # #}, {@ @ @ @}, {& & &}
 
 Let's look again into the gravitational force function
 
-We can see:
- - The higher **F**, the less group can be divided. (strong force pull more matter, so less chance to create many of groups)
- - The higher **e**, the more group can be divided. (less force pull less matter, more chance to create many of groups)
+![](https://blogdotrichanchordotcom.files.wordpress.com/2016/06/natural_force_function.jpg)
 
-So we have three ways of tuning **(F, e)**, and so perform different algorithms' complexity
+We can see:
+ - The higher **F** requires a greater **f**, the less group can be divided. (strong force pull more matter, so less chance to create many of groups)
+ - The higher **e** causes a weaker force, the more group can be divided. (less force pull less matter, more chance to create many of groups)
+
+By these observations, we have three ways of tuning **(F, e)**, and so perform different algorithms' complexity
 
 #### Fix F and find e
-We search for value of **e** until the algorithms can divide array into K groups.  
 
-Complexity: Nlog
+We search for value of **e** until the algorithms can divide array into K groups. Normally we fix a range, for ex: (1, 100]. **e** is a real number, so we choose small epsilon to find **e**.
+
+So the space to find **e** is **Re = (100 - 1) / epsilon**
+
+Complexity: N*log(Re)
+
+Using this way we must ensure the range contains the value of **e** which can divide arrays into K groups.
 
 #### Fix e and find F
 
-#### Find both F and e
+This similar to method above, we search for F between the range of (max array value - min array value) / epsilon
+
+**RF = (max value - min value) / epsilon**
+
+Complexity: N*log(RF)
+
+Using this way we must ensure the range contains the value of **F** which can divide arrays into K groups.
 
 The result in the example from this post's introduction came from assigning fixed parameter **e = 4.0**
+```
+1 3 3 5 5 6 6 8 8 10 => {1}, {3, 3}, {5, 5, 6, 6}, {8, 8}, {10}
+```
 
+#### Find both F and e
+
+This way requires us to find **e** in **Re**, for each of **e** we find **F** in **RF** until the array can be divided into K groups.
+
+Complexity **N*log(Re)*log(RF)**.
+
+We recommend this third method in case we have no ideas about array's values distribution
 
 ## Application
 
