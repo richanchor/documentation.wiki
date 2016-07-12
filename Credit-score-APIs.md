@@ -8,6 +8,8 @@ https://creditscore.finsify.com/?f=csv&uid=user_id&request_id=some_reqid
 ```
 
 #### CSV format
+
+Input csv file describes user's transactions in format:
 ```
 date,message,amount
 ```
