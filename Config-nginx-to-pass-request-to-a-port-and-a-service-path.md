@@ -59,3 +59,11 @@ nginx: configuration file /etc/nginx/nginx.conf test is successful
 ```
 sudo nginx -s reload
 ```
+
+### Config nginx for messageClassify at classify.finsify.com (52.39.47.142)
+
+Instead of */etc/nginx/site-available/default*, edit file:
+
+```
+/etc/nginx/conf.d/classify.finsify.conf
+```
